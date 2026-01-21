@@ -6,6 +6,11 @@ After learning  the fundamentals of programming, I initiated the development of 
 
 <img width="1920" alt="Screenshot 2026-01-20 15-43-08" src="https://github.com/user-attachments/assets/e4bd230e-2462-4ca4-ae7a-a614bd422344" /> <img width="400" alt="Screenshot 2026-01-20 184900" src="https://github.com/user-attachments/assets/4be59e39-41f2-44d1-8adb-80555a636f47" /> <img width="400" alt="Screenshot 2026-01-20 15-44-56" src="https://github.com/user-attachments/assets/87b509e7-91c9-46d8-8d18-d7e4d23c59f7" /> <img width="400" alt="Screenshot 2026-01-20 231559" src="https://github.com/user-attachments/assets/e935ffcf-a9d8-44d2-9ee6-60fb7923efae" /> <img width="400" alt="Screenshot 2026-01-20 231650" src="https://github.com/user-attachments/assets/5a794aa2-2fe5-48dd-9344-8f2ddae0d0aa" /> <img width="400" alt="Screenshot 2026-01-20 232005" src="https://github.com/user-attachments/assets/8baefb46-cadb-4d19-8f77-c3c32381779d" /> <img width="400" alt="Screenshot 2026-01-20 232800" src="https://github.com/user-attachments/assets/b7e5bd4d-1b01-4204-829f-ed0655fb02a9" /> <img width="400" alt="Screenshot 2026-01-20 232032" src="https://github.com/user-attachments/assets/7dd94e7a-a779-4829-ba0c-5071fbbecb8c" /> <img width="400" height="1440" alt="Screenshot 2026-01-20 232959" src="https://github.com/user-attachments/assets/32930e16-85fd-4ea0-9991-3d20653d015a" />
 
+
+
+https://github.com/user-attachments/assets/faa59f48-a717-4048-bd74-c448efaf4313
+
+
 ## My Prototypes
 The following is a technical sandbox where I have tried to replicate core gameplay mechanics from Horizon Zero Dawn:
 
